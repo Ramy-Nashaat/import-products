@@ -1,0 +1,15 @@
+vendor/
+*.log
+.env
+.env.local
+*.tmp
+/do-import.php
+/save-hf-key.php
+/test-hf-generate.php
+/debug-hf.php
+/generate-all-images.php
+/generate-missing.php
+/cleanup-dupes.php
+/list-products.php
+/check-posts.php
+/update-page.php

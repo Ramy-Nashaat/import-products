@@ -1,0 +1,14 @@
+{
+    "name": "products-import-ai/products-import-ai",
+    "description": "WordPress plugin for importing products from Excel and generating AI images",
+    "type": "wordpress-plugin",
+    "require": {
+        "php": ">=8.0",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "autoload": {
+        "psr-4": {
+            "ProductsImportAI\\": "includes/"
+        }
+    }
+}
